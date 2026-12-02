@@ -3,6 +3,20 @@ Vitals
 
 Vitals is a GNOME Shell extension for displaying your computer's temperature, voltage, fan speed, memory usage, processor load, system resources, network speed and storage stats in your GNOME Shell's top menu bar. This is a one stop shop to monitor all of your vital sensors. Vitals uses asynchronous polling to provide a smooth user experience.
 
+## GNOME 42 fork: Since Resume
+
+This branch is based on Vitals v61 and adds a **Since Resume** sensor for GNOME Shell 42. It makes it easy to see how long the computer has been awake since its last suspend.
+
+![Since Resume sensor and wake-up time tooltip in the GNOME panel](screenshots/since-resume-panel.png)
+
+* A dedicated panel icon and live counter showing the time since the last resume.
+* Resume tracking that survives screen locks and uses systemd to refine the wake-up timestamp when available.
+* A tooltip showing the local wake-up time when hovering over the indicator (including the date if the resume occurred on an earlier day).
+
+To display the counter in the top panel, open the Vitals menu, expand **System**, and select **Since Resume**. Hover over its icon or value to see the wake-up time.
+
+These improvements are specific to the `gnome42` branch of this fork.
+
 ![How it works](https://raw.githubusercontent.com/corecoding/Vitals/main/howtouse.gif)
 
 ## Installation
